@@ -83,6 +83,12 @@ TryHackMe-Phishing-Analysis-Tools/
     └── Case-02-Malicious-Excel-Analysis.md
 ```
 
+## Lab Completion Evidence
+
+The following screenshot records the completed TryHackMe room progress.
+
+![TryHackMe Phishing Analysis Tools room progress](Phishing-Analysis-Tools/Screenshots/08-tryhackme-room-progress.png)
+
 ## Skills Demonstrated
 
 - Phishing Analysis
