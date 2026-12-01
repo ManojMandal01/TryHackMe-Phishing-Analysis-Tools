@@ -1,74 +1,16 @@
-# Phishing Analysis Tools – SOC Investigation
+# Investigation Screenshots
 
-## Overview
+These screenshots were captured during the completed TryHackMe **Phishing Analysis Tools** room. They are included as supporting evidence for the written investigation notes.
 
-This project documents my practical learning and investigations from the TryHackMe **Phishing Analysis Tools** room.
-
-The project focuses on phishing email investigation, email header and body analysis, threat intelligence, malware sandbox analysis, and IOC identification.
-
-## Learning Objectives
-
-- Understand phishing email investigation methodology.
-- Analyze email headers and authentication results.
-- Extract suspicious URLs and attachments.
-- Perform IP, domain, and file hash reputation checks.
-- Investigate suspicious files using malware sandboxes.
-- Identify Indicators of Compromise (IOCs).
-- Prepare structured SOC investigation reports.
-
-## Documentation
-
-| Document | Description |
+| File | Evidence |
 |---|---|
-| [Email Header Analysis](Email-Header-Analysis.md) | Email headers, sender IP, SPF and Return-Path |
-| [Email Body Analysis](Email-Body-Analysis.md) | Suspicious links and attachment investigation |
-| [IOC Collection](IOC-Collection.md) | Collecting and documenting threat indicators |
-| [Malware Sandbox Analysis](Malware-Sandbox-Analysis.md) | Analyzing suspicious files and behavior |
-| [PhishTool Analysis](PhishTool-Analysis.md) | Phishing investigation using PhishTool |
-| [Investigation Notes](Investigation-Notes.md) | Practical investigation notes |
+| `01-phishing-email.png` | Original phishing email presented for analysis |
+| `02-email-header-raw.png` | Raw email headers used during header investigation |
+| `03-anyrun-analysis-overview.png` | ANY.RUN sandbox investigation overview |
+| `04-anyrun-network-requests.png` | Network requests observed in the sandbox |
+| `05-anyrun-process-behavior.png` | Process/behavior activity observed in the sandbox |
+| `06-anyrun-http-request-details.png` | HTTP request details from the sandbox |
+| `07-anyrun-network-threat-details.png` | Network threat details shown by the sandbox |
+| `08-tryhackme-room-progress.png` | TryHackMe room page/progress evidence |
 
-## Practical Case Studies
-
-### Case 01 – Netflix Phishing Investigation
-
-Investigated a Netflix-themed phishing email, analyzed its headers, identified suspicious URLs, and reviewed PDF attachment behavior using ANY.RUN.
-
-[Read Case Study 01](Case-01-Netflix-Phishing.md)
-
-### Case 02 – Malicious Excel Attachment
-
-Investigated a suspicious Excel attachment, identified EQNEDT32.EXE process execution, examined CVE-2017-11882 exploitation, and analyzed suspicious network activity.
-
-[Read Case Study 02](Case-02-Malicious-Excel-Analysis.md)
-
-## Tools Used
-
-- Thunderbird
-- Google Message Header Analyzer
-- CyberChef
-- VirusTotal
-- Cisco Talos Intelligence
-- IPinfo
-- URLScan.io
-- ANY.RUN
-- Hybrid Analysis
-- PhishTool
-
-## Skills Demonstrated
-
-- Phishing Analysis
-- Email Security
-- Email Header Investigation
-- URL and Domain Analysis
-- Threat Intelligence
-- Malware Sandbox Investigation
-- IOC Extraction
-- SOC Incident Documentation
-
-## Learning Platform
-
-TryHackMe – [Phishing Analysis Tools](https://tryhackme.com/room/phishingtoolset)
-
-**Project Type:** Blue Team / SOC Analyst Practical Lab
-
-**Status:** Documentation and case studies published.
+Screenshots are evidence only; conclusions and indicators are documented in the corresponding Markdown investigation files.
