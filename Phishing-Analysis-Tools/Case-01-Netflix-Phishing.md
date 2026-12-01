@@ -25,12 +25,16 @@ Investigate a suspicious email impersonating Netflix and identify malicious indi
 | Return-Path Domain | etekno.xyz |
 | Impersonated Brand | Netflix |
 
+![Original phishing email](Screenshots/01-phishing-email.png)
+
 ### Suspicious Indicators
 
 - The email creates urgency by claiming the account is on hold.
 - It requests users to update their payment information.
 - The sender infrastructure uses a suspicious Return-Path domain.
 - The email contains a shortened URL hiding its actual destination.
+
+![Raw email headers](Screenshots/02-email-header-raw.png)
 
 ## 3. URL Investigation
 
