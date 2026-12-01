@@ -80,7 +80,16 @@ TryHackMe-Phishing-Analysis-Tools/
     ├── Malware-Sandbox-Analysis.md
     ├── PhishTool-Analysis.md
     ├── Case-01-Netflix-Phishing.md
-    └── Case-02-Malicious-Excel-Analysis.md
+    ├── Case-02-Malicious-Excel-Analysis.md
+    └── Screenshots/
+        ├── 01-phishing-email.png
+        ├── 02-email-header-raw.png
+        ├── 03-anyrun-analysis-overview.png
+        ├── 04-anyrun-network-requests.png
+        ├── 05-anyrun-process-behavior.png
+        ├── 06-anyrun-http-request-details.png
+        ├── 07-anyrun-network-threat-details.png
+        └── 08-tryhackme-room-progress.png
 ```
 
 ## Lab Completion Evidence
