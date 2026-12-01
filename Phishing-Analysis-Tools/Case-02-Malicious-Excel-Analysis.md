@@ -40,6 +40,8 @@ During sandbox investigation, the Excel attachment triggered suspicious process 
 - The Excel attachment triggered suspicious process execution.
 - EQNEDT32.EXE was identified during the investigation.
 - The activity was associated with CVE-2017-11882.
+
+![ANY.RUN process behavior showing EQNEDT32.EXE and CVE-2017-11882](Screenshots/05-anyrun-process-behavior.png)
 - The vulnerability is related to Microsoft Equation Editor.
 
 ## 4. Vulnerability Analysis
@@ -71,6 +73,8 @@ The sandbox revealed suspicious network activity associated with the malicious a
 - The malicious process generated suspicious HTTP requests.
 - A COVID-19-themed executable download was observed.
 - Network threat detection identified potentially malicious traffic.
+
+![ANY.RUN network threat details](Screenshots/07-anyrun-network-threat-details.png)
 
 ## 6. Indicators of Compromise (IOCs)
 
