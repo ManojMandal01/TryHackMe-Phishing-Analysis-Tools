@@ -56,6 +56,8 @@ The link should be investigated in a controlled environment without directly ope
 
 ### ANY.RUN Analysis
 
+![ANY.RUN analysis overview](Screenshots/03-anyrun-analysis-overview.png)
+
 The provided ANY.RUN sandbox analysis classified the activity as:
 
 **Verdict:** Suspicious activity
@@ -75,6 +77,10 @@ The PDF attachment contained a suspicious URL.
 - The PDF was associated with suspicious network activity.
 - A URL was observed in the process command line.
 - DNS/network activity showed communication involving the destination IP.
+
+![ANY.RUN network requests](Screenshots/04-anyrun-network-requests.png)
+
+![ANY.RUN HTTP request details](Screenshots/06-anyrun-http-request-details.png)
 
 ## 5. Indicators of Compromise (IOCs)
 
