@@ -1,85 +1,74 @@
-# Phishing Analysis Tools – Investigation Report
+# Phishing Analysis Tools – SOC Investigation
 
-## 1. Introduction
+## Overview
 
-This directory contains my practical investigation notes from the Phishing Analysis Tools room on TryHackMe.
+This project documents my practical learning and investigations from the TryHackMe **Phishing Analysis Tools** room.
 
-The lab focuses on identifying phishing emails, extracting email artifacts, investigating malicious attachments, and analyzing suspicious network activity using security tools.
+The project focuses on phishing email investigation, email header and body analysis, threat intelligence, malware sandbox analysis, and IOC identification.
 
-## 2. Investigation Objectives
+## Learning Objectives
 
-- Identify suspicious email characteristics.
+- Understand phishing email investigation methodology.
 - Analyze email headers and authentication results.
-- Extract sender IPs, domains, and URLs.
-- Investigate file hashes and attachment reputation.
-- Analyze malicious attachments using ANY.RUN.
-- Identify suspicious processes and network connections.
-- Extract Indicators of Compromise (IOCs).
+- Extract suspicious URLs and attachments.
+- Perform IP, domain, and file hash reputation checks.
+- Investigate suspicious files using malware sandboxes.
+- Identify Indicators of Compromise (IOCs).
+- Prepare structured SOC investigation reports.
 
-## 3. Tools Used
+## Documentation
 
-| Tool | Investigation Purpose |
+| Document | Description |
 |---|---|
-| Thunderbird | Email source analysis |
-| Message Header Analyzer | Header investigation |
-| IPinfo | IP intelligence |
-| URLScan.io | URL analysis |
-| Cisco Talos | Reputation checks |
-| VirusTotal | Threat intelligence |
-| CyberChef | Artifact extraction |
-| ANY.RUN | Dynamic malware analysis |
-| PhishTool | Phishing investigation |
+| [Email Header Analysis](Email-Header-Analysis.md) | Email headers, sender IP, SPF and Return-Path |
+| [Email Body Analysis](Email-Body-Analysis.md) | Suspicious links and attachment investigation |
+| [IOC Collection](IOC-Collection.md) | Collecting and documenting threat indicators |
+| [Malware Sandbox Analysis](Malware-Sandbox-Analysis.md) | Analyzing suspicious files and behavior |
+| [PhishTool Analysis](PhishTool-Analysis.md) | Phishing investigation using PhishTool |
+| [Investigation Notes](Investigation-Notes.md) | Practical investigation notes |
 
-## 4. Investigation Cases
+## Practical Case Studies
 
-### Case 1: Netflix-Themed Phishing Email
+### Case 01 – Netflix Phishing Investigation
 
-Investigated an email containing an account-hold notification and a payment-update request.
+Investigated a Netflix-themed phishing email, analyzed its headers, identified suspicious URLs, and reviewed PDF attachment behavior using ANY.RUN.
 
-Focus areas:
-- Sender and recipient identification.
-- Email routing and authentication.
-- Return-Path investigation.
-- Suspicious link extraction.
+[Read Case Study 01](Case-01-Netflix-Phishing.md)
 
-### Case 2: Suspicious PDF Attachment
+### Case 02 – Malicious Excel Attachment
 
-Investigated a PDF attachment using ANY.RUN.
+Investigated a suspicious Excel attachment, identified EQNEDT32.EXE process execution, examined CVE-2017-11882 exploitation, and analyzed suspicious network activity.
 
-Focus areas:
-- File identification and hash analysis.
-- Sandbox classification.
-- Process activity.
-- URL and DNS investigation.
+[Read Case Study 02](Case-02-Malicious-Excel-Analysis.md)
 
-### Case 3: Suspicious Excel Attachment
+## Tools Used
 
-Investigated an Excel attachment using ANY.RUN.
+- Thunderbird
+- Google Message Header Analyzer
+- CyberChef
+- VirusTotal
+- Cisco Talos Intelligence
+- IPinfo
+- URLScan.io
+- ANY.RUN
+- Hybrid Analysis
+- PhishTool
 
-Focus areas:
-- Process tree investigation.
-- Suspicious executable identification.
-- CVE-2017-11882 investigation.
-- HTTP request analysis.
-- Network threat identification.
+## Skills Demonstrated
 
-## 5. Investigation Documentation
+- Phishing Analysis
+- Email Security
+- Email Header Investigation
+- URL and Domain Analysis
+- Threat Intelligence
+- Malware Sandbox Investigation
+- IOC Extraction
+- SOC Incident Documentation
 
-Detailed findings are available in:
+## Learning Platform
 
-- `Investigation-Notes.md`
-- `Email-Header-Analysis.md`
-- `Malware-Sandbox-Analysis.md`
-- `Indicators-of-Compromise.md`
+TryHackMe – [Phishing Analysis Tools](https://tryhackme.com/room/phishingtoolset)
 
-## 6. Evidence
+**Project Type:** Blue Team / SOC Analyst Practical Lab
 
-Screenshots from the controlled lab environment will be stored in the `Screenshots/` directory.
-
-## 7. Conclusion
-
-This practical exercise helped develop an understanding of phishing investigation workflows, threat intelligence, email artifact extraction, and malware sandbox analysis from a Level 1 SOC Analyst perspective.
-
-**Platform:** TryHackMe  
-**Room:** Phishing Analysis Tools  
-**Category:** SOC Analyst / Blue Team
+**Status:** Documentation and case studies published.
