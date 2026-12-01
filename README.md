@@ -1,97 +1,68 @@
 # TryHackMe – Phishing Analysis Tools
 
-**SOC Analyst | Blue Team | Email Security | Threat Intelligence**
+![Category](https://img.shields.io/badge/Category-SOC%20Analyst-blue)
+![Focus](https://img.shields.io/badge/Focus-Blue%20Team-green)
+![Platform](https://img.shields.io/badge/Platform-TryHackMe-red)
+![Status](https://img.shields.io/badge/Status-Documentation%20Published-success)
 
-## Overview
+## Project Overview
 
-This repository contains my hands-on practical work from the **Phishing Analysis Tools** room on TryHackMe.
+This repository contains my practical learning, investigation notes, and case studies from the **Phishing Analysis Tools** room on TryHackMe.
 
-The project focuses on investigating suspicious emails, analyzing email headers and bodies, identifying phishing indicators, examining malicious attachments, and using threat intelligence and malware sandbox tools.
+The project focuses on phishing email investigation, email header and body analysis, threat intelligence, malware sandbox investigation, and identifying Indicators of Compromise (IOCs).
 
-The objective is to develop practical skills required by a Level 1 Security Operations Center (SOC) Analyst.
+My objective is to develop practical SOC Analyst skills through hands-on phishing investigations and structured incident documentation.
 
-## Learning Objectives
+## Objectives
 
-- Understand the fundamentals of phishing investigation.
 - Analyze suspicious email headers and authentication results.
-- Identify suspicious email addresses, domains, and URLs.
-- Extract and investigate email artifacts.
-- Perform IP and domain reputation checks.
-- Calculate file hashes using Linux.
-- Understand malware sandbox analysis.
-- Investigate suspicious processes and network activity.
-- Identify Indicators of Compromise (IOCs).
+- Identify phishing indicators and social engineering techniques.
+- Extract and investigate suspicious URLs.
+- Analyze malicious email attachments.
+- Perform file hash and reputation checks.
+- Investigate malware behavior using sandbox environments.
+- Collect and document Indicators of Compromise.
+- Prepare structured security investigation reports.
 
 ## Tools & Technologies
 
 | Tool | Purpose |
 |---|---|
-| Mozilla Thunderbird | Email investigation |
-| Google Message Header Analyzer | Email header analysis |
-| IPinfo | IP intelligence |
-| URLScan.io | URL investigation |
-| Cisco Talos | Threat reputation |
-| CyberChef | URL extraction |
-| VirusTotal | Threat intelligence |
-| ANY.RUN | Malware sandbox analysis |
-| PhishTool | Phishing investigation |
-| Linux | File hash calculation |
+| Thunderbird | Email inspection and header analysis |
+| CyberChef | Artifact and URL extraction |
+| VirusTotal | File and URL reputation |
+| Cisco Talos | Threat intelligence |
+| IPinfo | IP address investigation |
+| URLScan.io | Website and URL analysis |
+| ANY.RUN | Interactive malware sandbox |
+| Hybrid Analysis | Malware investigation |
+| PhishTool | Phishing email investigation |
 
 ## Practical Investigations
 
-### 1. Netflix Phishing Email
+### Case Study 01 – Netflix Phishing Investigation
 
-Investigated a suspicious email impersonating Netflix.
-
-Key activities:
-- Analyzed email headers.
-- Identified sender and recipient information.
-- Examined the Return-Path field.
-- Extracted suspicious shortened URLs.
-- Identified potential phishing indicators.
-
-### 2. Malicious PDF Analysis
-
-Investigated a suspicious PDF attachment using ANY.RUN.
+Investigated a phishing email impersonating Netflix.
 
 Key activities:
-- Examined sandbox classification.
-- Identified file metadata and MD5 hash.
-- Investigated process activity.
-- Extracted suspicious URLs.
-- Examined DNS and network activity.
+- Email header investigation.
+- Suspicious sender infrastructure identification.
+- Shortened URL analysis.
+- PDF attachment investigation.
+- ANY.RUN sandbox analysis.
+- IOC collection.
 
-### 3. Malicious Excel Attachment Analysis
+### Case Study 02 – Malicious Excel Attachment
 
 Investigated a suspicious Excel attachment using ANY.RUN.
 
 Key activities:
-- Analyzed process execution.
-- Identified suspicious Equation Editor activity.
-- Investigated CVE-2017-11882.
-- Examined HTTP requests.
-- Identified suspicious network activity.
-
-## Key Technical Findings
-
-- Identified phishing indicators in a Netflix-themed email.
-- Investigated suspicious sender infrastructure.
-- Analyzed malicious PDF and Excel attachments.
-- Identified `EQNEDT32.EXE` during sandbox analysis.
-- Identified the vulnerability `CVE-2017-11882`.
-- Examined suspicious HTTP requests and DNS activity.
-
-## Skills Demonstrated
-
-- Phishing Email Analysis
-- Email Header Analysis
-- IOC Extraction
-- Threat Intelligence
-- IP and URL Reputation Analysis
-- Malware Sandbox Investigation
-- Process Analysis
-- Network Traffic Analysis
-- Security Incident Documentation
+- Process execution analysis.
+- Identification of EQNEDT32.EXE.
+- Investigation of CVE-2017-11882.
+- Suspicious network activity analysis.
+- Malware download identification.
+- IOC documentation.
 
 ## Repository Structure
 
@@ -102,31 +73,41 @@ TryHackMe-Phishing-Analysis-Tools/
 │
 └── Phishing-Analysis-Tools/
     ├── README.md
-    ├── Investigation-Notes.md
     ├── Email-Header-Analysis.md
+    ├── Email-Body-Analysis.md
+    ├── IOC-Collection.md
+    ├── Investigation-Notes.md
     ├── Malware-Sandbox-Analysis.md
-    ├── Indicators-of-Compromise.md
-    └── Screenshots/
+    ├── PhishTool-Analysis.md
+    ├── Case-01-Netflix-Phishing.md
+    └── Case-02-Malicious-Excel-Analysis.md
 ```
+
+## Skills Demonstrated
+
+- Phishing Analysis
+- SOC Alert Investigation
+- Email Security
+- Email Header Analysis
+- Threat Intelligence
+- Malware Sandbox Analysis
+- IOC Extraction
+- Network Traffic Investigation
+- Incident Documentation
 
 ## Learning Platform
 
-- Platform: TryHackMe
-- Room: Phishing Analysis Tools
-- Learning Path: SOC Level 1
-- Category: SOC Analyst / Blue Team
+**TryHackMe Room:** [Phishing Analysis Tools](https://tryhackme.com/room/phishingtoolset)
+
+**Category:** SOC Analyst / Blue Team
 
 ## Disclaimer
 
-This repository is for educational and cybersecurity portfolio purposes.
+This repository is intended for educational and defensive cybersecurity purposes.
 
-All investigations were performed in the controlled TryHackMe lab environment using the provided resources and sandbox reports.
-
-Potentially malicious indicators are documented for defensive analysis. Malicious URLs and domains should be defanged to prevent accidental access.
-
-TryHackMe retains ownership of its platform content and learning materials.
+All investigations were performed using authorized learning environments and sandbox resources. Suspicious URLs, domains, and indicators are documented for analysis purposes only.
 
 ---
 
-**Author:** Cybersecurity Learner  
-**Focus:** SOC Analysis | Blue Team | Threat Investigation
+**Author:** Manoj Mandal  
+**Focus:** Cybersecurity | SOC Analyst | Blue Team
